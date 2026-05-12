@@ -1,0 +1,10 @@
+node_modules/
+dist/
+data/
+.env
+.env.local
+*.log
+*.traineddata
+.DS_Store
+.vscode/
+.idea/
